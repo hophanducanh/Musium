@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/original"
+        android:title="Original"/>
+    <item
+        android:id="@+id/large2x"
+        android:title="Large2x"/>
+    <item
+        android:id="@+id/large"
+        android:title="Large"/>
+    <item
+        android:id="@+id/medium"
+        android:title="Medium"/>
+    <item
+        android:id="@+id/small"
+        android:title="Small"/>
+    <item
+        android:id="@+id/portrait"
+        android:title="Portrait"/>
+    <item
+        android:id="@+id/landscape"
+        android:title="Landscape"/>
+    <item
+        android:id="@+id/tiny"
+        android:title="Tiny"/>
+</menu>

@@ -1,0 +1,22 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Musium" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">#00C2CB</item>
+        <item name="colorPrimaryVariant">#1DB1B7</item>
+        <item name="colorOnPrimary">@color/white</item>
+    </style>
+
+    <style name="roundedImageView">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="TabLayoutTextSize" parent="TextAppearance.Design.Tab">
+        <item name="android:textSize">@dimen/_10sdp</item>
+        <item name="fontFamily">@font/century_gothic_bold</item>
+        <item name="textAllCaps">false</item>
+    </style>
+
+    <style name="Theme.Musium" parent="Base.Theme.Musium" />
+</resources>
